@@ -1,0 +1,9 @@
+{
+  "name": "control-os",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CONTROL OS \u2014 Meta Ads agency client control system",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

@@ -1,0 +1,13 @@
+.env.example
+.gitignore
+README.md
+dashboard/index.html
+docs/ARCHITECTURE.md
+docs/DEPLOY.md
+docs/PRODUCT_SCOPE.md
+index.html
+package.json
+site/index.html
+supabase/README.md
+supabase/SCHEMA.md
+vercel.json
