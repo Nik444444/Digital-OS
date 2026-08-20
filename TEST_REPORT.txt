@@ -1,0 +1,5 @@
+JavaScript syntax: PASS
+Autonomous preview startup: PASS
+Visible app before JavaScript: PASS
+Competitor Intelligence demo: PASS
+No external dependency on startup: PASS
